@@ -1,0 +1,9 @@
+{
+  "name": "analisis-rapor-audio-potensi-ananda-vercel",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": {}
+}
